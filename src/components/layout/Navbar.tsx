@@ -4,11 +4,11 @@ import SearchBar from '../ui/SearchBar'
 
 const categories = [
     'All Categories',
-    'Electronics',
-    'Cameras',
-    'Tools',
-    'Fashion',
-    'Outdoor',
+    'Electronics & Gadgets',
+    'Tools & Equipment',
+    'Sports & Outdoors',
+    'Fashion & Accessories',
+    'Events & Party Supplies',
 ]
 
 function Navbar() {
