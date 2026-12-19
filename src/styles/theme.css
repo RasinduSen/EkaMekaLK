@@ -1,0 +1,20 @@
+:root {
+  /* Brand colours */
+  --brand-primary: #075c3b;
+  --brand-secondary: #0d3829;
+  --brand-accent: #b5d8bd;
+
+  /* Backgrounds */
+  --background: #ffffff;
+  --surface: #f5f7f4;
+
+  /* Text */
+  --text-primary: #17231c;
+  --text-secondary: #68746c;
+
+  /* Borders */
+  --border: #e5eae6;
+
+  /* Component styling */
+  --radius-card: 12px;
+}
